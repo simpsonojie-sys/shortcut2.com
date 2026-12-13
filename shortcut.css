@@ -1,0 +1,14 @@
+.container{
+    width: 500px;
+    height: 500px;
+    background-color: bisque;
+}
+.container h1{
+    color: rgb(211, 119, 119);
+}
+.container p{
+    color: rgb(84, 121, 134);
+}
+.container button{
+    color: rgb(96, 129, 140);
+}

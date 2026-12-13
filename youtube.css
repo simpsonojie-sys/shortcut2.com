@@ -1,0 +1,5 @@
+.container{
+    background: linear-gradient(red,rgb(222, 181, 181));
+    max-width: 900px;
+    min-height: 700px;
+}
